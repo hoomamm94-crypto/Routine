@@ -1,0 +1,29 @@
+{
+  "name": "routine",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ROUTINE | روتيني — private, offline-first habit tracker (water, vegetables, fiber)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test": "vitest run",
+    "e2e": "node tests/e2e/run.mjs",
+    "icons": "node scripts/make-icons.mjs",
+    "typecheck": "tsc -b"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "fake-indexeddb": "^6.2.9",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21",
+    "vitest": "^2.1.9"
+  }
+}
